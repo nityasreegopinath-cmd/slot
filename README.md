@@ -1,5 +1,5 @@
-# Ex02 Time Table
-## Date: 25.11.2026 
+# Ex04 Time Table
+## Date: 1.12.2026 
 
 ## AIM
 To write a html webpage page to display your slot timetable.
@@ -147,8 +147,7 @@ Execute the program using runserver command.
 ## OUTPUT
 
 
-![alt text](image-1.png)
-
+![alt text](image.png)
 
 ## RESULT
 The program for creating slot timetable using basic HTML tags is executed successfully.
